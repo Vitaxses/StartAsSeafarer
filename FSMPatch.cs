@@ -14,5 +14,6 @@ static class FSMPatch
             return;
 
         fsm.Fsm.GetState("Check Unlocked").Actions.FirstOrDefault(a => a is GetIsCrestUnlocked)?.Enabled = false;
+        PlayerData.instance.completedMemory_seafarer = true;
     }
 }
